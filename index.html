@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr"> <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dijital Kütüphane | Hasan Ali Yücel Klasikleri</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <h1 class="page-title">HASAN ALİ YÜCEL KLASİKLER DİZİSİ</h1>
+    </header>
+
+    <nav id="category-filter">
+        <div class="filter-container">
+            <button class="filter-btn active" data-category="Tümü">Tümü</button>
+            <button class="filter-btn" data-category="Roman">Roman</button>
+            <button class="filter-btn" data-category="Felsefe">Felsefe</button>
+            <button class="filter-btn" data-category="Öykü">Öykü</button>
+            <button class="filter-btn" data-category="Tiyatro">Tiyatro</button>
+        </div>
+    </nav>
+
+    <main id="book-container" class="book-grid">
+        </main> 
+
+    <div id="modal-overlay" class="modal-overlay hidden"> <div class="modal-content">
+            <button id="close-modal" class="close-btn" aria-label="Kapat">&times;</button>
+            
+            <h2 id="modal-title">Kitap Adı</h2>
+            <h3 id="modal-author">Yazar Adı</h3>
+            
+            <div class="modal-body">
+                <p><strong>Özet:</strong> <span id="modal-summary">...</span></p>
+                <hr>
+                <p><strong>Yazar Hakkında:</strong> <span id="modal-bio">...</span></p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
